@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\kj803\\Desktop\\shegoan\\sentinel-vision-ledger-main\\blockchain\\contracts\\AttendanceLog.sol": {
+      "lastModificationDate": 1780246041419,
+      "contentHash": "32abb9c4c02fa28d7edd69a55a16efb9",
+      "sourceName": "contracts/AttendanceLog.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "AttendanceLog"
+      ]
+    }
+  }
+}

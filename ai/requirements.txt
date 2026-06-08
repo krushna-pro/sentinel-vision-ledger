@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+opencv-python
+face-recognition
+ultralytics
+python-multipart
+numpy
+pydantic
+requests
